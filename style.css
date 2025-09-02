@@ -1,0 +1,464 @@
+* {
+  box-sizing: border-box;
+}
+/*GENERAL*/
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  color: white;
+  background-color: #141414;
+  user-select: none;
+}
+
+/*BANNER*/
+.banner {
+  width: 100%;
+  min-height: 100dvh;
+  background-image: url(./img/bg-banner.webp);
+  background-position: center top;
+  background-size: cover;
+  background-attachment: fixed;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  position: relative;
+}
+
+.banner__title {
+  text-align: center;
+  font-size: 5rem;
+  font-weight: 500;
+}
+
+.banner__button {
+  padding: 1.5rem 5rem;
+  background-color: #f9ef23;
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.banner__logotype {
+  position: absolute;
+  top: 0px;
+  left: 0;
+  width: 200px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  justify-content: center;
+  align-items: center;
+  margin: 50px;
+}
+
+.banner__img {
+  width: 100%;
+}
+
+.banner__gymname {
+  font-size: 20px;
+  font-weight: 100;
+  letter-spacing: 3px;
+}
+
+/*SECTION ABOUT-US*/
+.about-us {
+  width: 100%;
+  min-height: 100dvh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 3rem;
+  font-size: 30px;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.about-us__content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.about-us__title {
+  font-size: 2em;
+  margin: 0;
+  color: #f9ef23;
+}
+
+.about-us__text {
+  font-size: 0.9em;
+}
+
+.about-us__link {
+  color: white;
+  font-size: 0.8em;
+}
+
+.about-us__container-img {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+  align-items: start;
+}
+
+.img1 {
+  background-image: url(./img/img-1.webp);
+  background-position: left 20% center;
+  background-size: cover;
+  overflow: hidden;
+}
+
+.img2 {
+  background-image: url(./img/img-2.webp);
+  background-position: center center;
+  background-size: cover;
+  overflow: hidden;
+  align-self: end;
+}
+
+.about-us__img {
+  width: 100%;
+  min-height: 450px;
+}
+
+@media screen and (min-width: 1500px) {
+  .about-us {
+    font-size: 40px;
+  }
+
+  .about-us__img {
+    min-height: 550px;
+  }
+}
+
+@media screen and (max-width: 800px) {
+  .about-us {
+    font-size: 30px;
+    gap: 12px;
+  }
+
+  .about-us__container-img {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5px;
+    align-items: start;
+  }
+
+  .about-us__img {
+    min-height: 650px;
+  }
+}
+
+@media screen and (max-width: 650px) {
+  .about-us {
+    font-size: 25px;
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 1rem;
+  }
+
+  .about-us__container-img {
+    display: grid;
+    gap: 5px;
+    align-items: start;
+  }
+
+  .about-us__img {
+    min-height: 350px;
+  }
+}
+
+/*OFFER*/
+.offer {
+  width: 100%;
+  min-height: 100dvh;
+  font-size: 30px;
+  text-align: center;
+  padding: 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.offer__title {
+  font-size: 1.8em;
+  font-weight: 100;
+  margin: 0;
+  color: #f9ef23;
+  margin-bottom: 1rem;
+}
+
+.offer__text {
+  font-size: 0.7em;
+  margin: 0;
+  margin-bottom: 2.5rem;
+}
+
+.offer__container-img {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+}
+
+.offer__img {
+  min-height: 400px;
+  background-color: #f9ef23;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 0.8em;
+}
+
+.offer-img-1 {
+  background-image: url(./img/offer-img-1.webp);
+  background-position: center center;
+  background-size: cover;
+}
+
+.offer-img-2 {
+  background-image: url(./img/offer-img-2.webp);
+  background-position: center center;
+  background-size: cover;
+}
+
+.offer-img-3 {
+  background-image: url(./img/offer-img-3.webp);
+  background-position: center center;
+  background-size: cover;
+}
+
+@media screen and (min-width: 1440px) {
+  .offer {
+    font-size: 40px;
+  }
+
+  .offer__img {
+    min-height: 600px;
+  }
+}
+
+@media screen and (max-width: 700px) {
+  .offer {
+    font-size: 25px;
+  }
+
+  .offer__img {
+    min-height: 500px;
+  }
+}
+
+@media screen and (max-width: 550px) {
+  .offer {
+    font-size: 25px;
+  }
+
+  .offer__container-img {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .offer__img {
+    min-height: 400px;
+  }
+}
+
+/*TESTIMONIALS*/
+.testimonials {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+  padding: 2rem;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.testimonials__title {
+  font-size: 2em;
+  color: #f9ef23;
+  text-align: center;
+}
+
+.testimonials__container-img {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  font-size: 0.5em;
+  min-height: 400px;
+  gap: 2rem;
+}
+
+.testimonials__img {
+  display: flex;
+  align-items: end;
+}
+
+.testimonials__text-box {
+  width: 100%;
+  background-color: #f9ef23a2;
+  color: #141414;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.testimonials__img-1 {
+  background-image: url(./img/testimonial-Dolores.webp);
+  background-position: center top 60%;
+  background-size: cover;
+}
+
+.testimonials__img-2 {
+  background-image: url(./img/testimonial-Lauren.webp);
+  background-position: left 30% center;
+  background-size: cover;
+}
+
+.testimonials__img-3 {
+  background-image: url(./img/testimonial-Tomas.webp);
+  background-position: center top 30%;
+  background-size: cover;
+}
+
+.testimonials__text {
+  font-size: 1em;
+}
+
+.testimonials__person {
+  font-size: 1em;
+  font-style: italic;
+}
+
+@media screen and (min-width: 1440px) {
+  .testimonials__container-img {
+    font-size: 0.8em;
+    min-height: 600px;
+  }
+}
+
+@media screen and (max-width: 1025px) {
+  .testimonials__container-img {
+    font-size: 0.6em;
+    min-height: 500px;
+  }
+}
+
+@media screen and (max-width: 868px) {
+  .testimonials__container-img {
+    min-height: 700px;
+    color: white;
+  }
+}
+
+@media screen and (max-width: 625px) {
+  .testimonials__container-img {
+    display: grid;
+    grid-template-columns: 1fr;
+    font-size: 0.5em;
+    min-height: 1500px;
+    gap: 2rem;
+  }
+}
+
+/*CONTACT*/
+.contact {
+  min-height: 100dvh;
+  font-size: 30px;
+  display: grid;
+  grid-template-columns: 1fr;
+  background-image: url(./img/bg-contact.webp);
+  background-position: center top 15%;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.contact__title {
+  color: #f9ef23;
+  font-size: 2em;
+  padding: 5rem;
+  font-style: italic;
+  max-width: 1600px;
+}
+
+.contact__container {
+  background-color: #f9ef23;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 2.5rem;
+  color: #141414;
+  padding: 0 3rem;
+}
+
+.contact__title-container {
+  letter-spacing: 3px;
+  font-weight: 100;
+  font-style: italic;
+  font-size: 1.2em;
+  margin: 0;
+  margin-top: 2rem;
+}
+
+.contact__text-container {
+  font-size: 0.7em;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-bottom: 3rem;
+}
+
+@media screen and (min-width: 1450px) {
+  .contact__title {
+    padding: 5rem;
+  }
+
+  .contact {
+    font-size: 40px;
+  }
+
+  .contact__container {
+    padding: 0 5rem;
+  }
+}
+
+@media screen and (max-width: 850px) {
+  .contact__title {
+    padding: 2rem;
+  }
+
+  .contact {
+    font-size: 20px;
+  }
+
+  .contact__container {
+    padding: 0 1rem;
+  }
+}
+
+@media screen and (max-width: 500px) {
+  .contact {
+    font-size: 20px;
+  }
+
+  .contact__title {
+    padding: 1.5rem;
+  }
+
+  .contact__container {
+    grid-template-columns: 1fr;
+    align-items: center;
+    padding: 0 1rem;
+  }
+
+  .contact__title-container {
+    margin: 1rem 0;
+  }
+
+  .contact__text-container {
+    margin: 0;
+  }
+}
